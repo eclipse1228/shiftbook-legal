@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>교대달력 플러스 — 계정 및 데이터 삭제 안내</title>
+  <style>
+    :root {
+      --bg: #f6f7f9; --card: #fff; --ink: #111827; --muted: #4b5563; --line: #e5e7eb; --accent: #1d4ed8; --danger: #b91c1c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f14; --card: #121821; --ink: #f3f4f6; --muted: #9ca3af; --line: #232c3b; --accent: #60a5fa; --danger: #f87171;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height: 1.65; }
+    main { max-width: 720px; margin: 0 auto; padding: 24px 16px 56px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    h2 { margin: 26px 0 10px; font-size: 16px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    ol, ul { padding-left: 20px; margin: 8px 0; }
+    a { color: var(--accent); }
+    .warn { color: var(--danger); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>교대달력 플러스 계정 및 데이터 삭제 안내</h1>
+      <p class="meta">대상 앱: 교대달력 플러스 (<code>kr.shiftbook</code>) · 운영자: 매출팩토리</p>
+
+      <h2>방법 1. 앱 안에서 즉시 삭제 (권장)</h2>
+      <ol>
+        <li><strong>교대달력 플러스</strong> 앱을 열고 하단 <strong>설정</strong> 탭으로 이동합니다.</li>
+        <li><strong>전체 도구 → 계정 · 클라우드 동기화</strong>를 엽니다.</li>
+        <li>화면 하단의 <strong>계정 삭제</strong>를 누르고 확인합니다.</li>
+      </ol>
+      <p>확인 즉시 서울 리전 서버(Supabase)의 계정과 클라우드 동기화 데이터가 영구 삭제됩니다.</p>
+
+      <h2>방법 2. 앱을 삭제했거나 접속할 수 없는 경우</h2>
+      <p>Google 로그인에 사용한 이메일 주소에서 아래 주소로 <strong>“교대달력 플러스 계정 삭제 요청”</strong> 제목의 메일을 보내 주세요.</p>
+      <ul>
+        <li>이메일: <a href="mailto:qudtnrh@gmail.com?subject=%EA%B5%90%EB%8C%80%EB%8B%AC%EB%A0%A5%20%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">qudtnrh@gmail.com</a></li>
+        <li>처리 기한: 본인 확인 후 영업일 3일 이내 삭제 완료 및 회신</li>
+      </ul>
+
+      <h2>삭제되는 데이터 / 남는 데이터</h2>
+      <ul>
+        <li><strong>즉시 영구 삭제(서버)</strong>: Google 계정 식별자(UID)·이메일, 동기화된 근무표·메모·급여 설정·일정 사진 축소본·충돌 기록·기기 토큰</li>
+        <li><strong>이 기기에 남는 데이터(로컬)</strong>: 앱을 삭제하지 않았다면 휴대폰 안에 저장된 근무표 기록은 자동으로 지워지지 않습니다. 기기 기록까지 삭제하려면 앱을 삭제하거나 Android <em>설정 → 앱 → 교대달력 플러스 → 저장공간 → 데이터 삭제</em>를 실행하세요.</li>
+        <li><strong>결제 기록</strong>: Google Play 스토어의 일회성 광고 제거 구매 이력은 Google Play 정책에 따라 Google 계정에서 별도로 관리됩니다.</li>
+      </ul>
+
+      <p class="warn">삭제된 서버 계정과 동기화 데이터는 복구할 수 없습니다.</p>
+
+      <h2>운영자 및 개인정보 처리방침</h2>
+      <p>매출팩토리 · 대표자 고병수 · 사업자등록번호 602-12-73748 · <a href="index.html">개인정보 처리방침 보기</a></p>
+    </article>
+  </main>
+</body>
+</html>

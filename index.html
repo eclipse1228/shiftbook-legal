@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>교대달력 플러스 — 개인정보 처리방침</title>
+  <style>
+    :root {
+      --bg: #f6f7f9; --card: #fff; --ink: #111827; --muted: #4b5563; --line: #e5e7eb; --accent: #1d4ed8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f14; --card: #121821; --ink: #f3f4f6; --muted: #9ca3af; --line: #232c3b; --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height: 1.65; }
+    main { max-width: 720px; margin: 0 auto; padding: 24px 16px 56px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    h2 { margin: 28px 0 10px; font-size: 16px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+    h3 { margin: 16px 0 6px; font-size: 14px; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    ul { padding-left: 20px; margin: 6px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 14px; }
+    th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: rgba(127, 127, 127, 0.08); }
+    a { color: var(--accent); }
+    .notice { background: rgba(29, 78, 216, 0.07); border-left: 3px solid var(--accent); padding: 12px 14px; border-radius: 6px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>교대달력 플러스 개인정보 처리방침</h1>
+      <p class="meta">시행일: 2026-12-21 (정식 출시일 확정 시 갱신) · 적용 버전: 1.2.0 이상 · 패키지: <code>kr.shiftbook</code></p>
+
+      <div class="notice">
+        교대달력 플러스는 <strong>기본적으로 이 기기 안에만 저장</strong>되며 로그인 없이도 모든 핵심 기능을 쓸 수 있습니다.
+        원할 때만 Google 선택 로그인으로 서버 동기화(서울 리전)를 쓸 수 있고, 달력·급여·설정 하단 고정 배너 광고(Google AdMob) 및
+        일회성 광고 제거(₩4,900, Play 스토어 계정 복원)를 제공합니다.
+      </div>
+
+      <h2>1. 수집·저장하는 정보</h2>
+      <h3>기기 내 저장 (비로그인 포함)</h3>
+      <ul>
+        <li>근무표(조·패턴·날짜별 근무 유형), 근무 시간, 휴게, 연장 근무</li>
+        <li>시급·급여 설정과 세전 예상 급여, 추가 직장·계약 단가</li>
+        <li>메모, 할 일, 개인 일정, 생일·기념일, 일정에 첨부한 사진(축소본)</li>
+        <li>가족·동료 별칭, 맞교대·대근 이력, 휴가·연차 기록</li>
+        <li>알림 시각, 위젯·화면 설정</li>
+      </ul>
+
+      <h3>Google 선택 로그인·동기화 시 (직접 로그인한 경우에만)</h3>
+      <ul>
+        <li>Google 계정 식별자(UID), 이메일</li>
+        <li>직접 동기화한 근무표 전체(메모·급여 설정·일정 사진 축소본 포함) JSON 데이터 및 리비전·기기 식별자(UUID)</li>
+        <li>서버 위치: 대한민국 서울 리전 (<code>ap-northeast-2</code>, Supabase)</li>
+      </ul>
+
+      <h3>광고·결제 (Google Play / Google AdMob)</h3>
+      <ul>
+        <li>광고 표시·동의 관리를 위해 Google AdMob 및 UMP SDK가 광고 ID(AD_ID), IP 기반 대략적 위치, 앱 상호작용, 진단 정보를 처리할 수 있습니다.</li>
+        <li><strong>근무표·메모·급여 등 사용자가 입력한 개인 기록 본문은 광고 요청에 전달하지 않습니다.</strong></li>
+        <li>일회성 광고 제거(<code>remove_ads_lifetime</code>, ₩4,900) 구매·복원은 Google Play Billing으로 처리하며 별도 앱 로그인 없이 Play 스토어 계정으로 확인됩니다.</li>
+      </ul>
+
+      <h2>2. 전송 보안과 외부 공유</h2>
+      <ul>
+        <li>모든 네트워크 통신은 HTTPS(보안 연결)만 허용합니다 (<code>usesCleartextTraffic=false</code>).</li>
+        <li>사용자가 직접 실행한 공유(근무표 이미지, PDF·CSV·ICS 저장, 외부 캘린더 추가, <code>.shiftbook</code> 암호화 백업)는 선택한 앱·저장 위치의 정책을 따릅니다.</li>
+        <li>사진은 시스템 사진 선택기에서 사용자가 고른 한 장만 받습니다.</li>
+      </ul>
+
+      <h2>3. 사용하는 권한과 목적</h2>
+      <table>
+        <thead><tr><th>권한</th><th>목적</th></tr></thead>
+        <tbody>
+          <tr><td>알림 게시</td><td>출근·퇴근·메모·급여일 알림 표시</td></tr>
+          <tr><td>정확한 알람 예약</td><td>지정한 시각에 알림·기상 알람 울림</td></tr>
+          <tr><td>부팅 완료 수신</td><td>재부팅 후 알림 예약 복구 (잠금 해제 전 복구용으로 알림 시각·종류 식별자만 기기 보호 저장소에 보관하며 메모·급여 문구는 보관하지 않음)</td></tr>
+          <tr><td>전체 화면 알림·포그라운드 서비스·절전 해제·진동</td><td>기상 알람 화면과 소리</td></tr>
+          <tr><td>인터넷·네트워크 상태·광고 ID·결제</td><td>Google 선택 로그인·동기화, 하단 고정 배너 광고(AdMob), 일회성 광고 제거(Play Billing)</td></tr>
+        </tbody>
+      </table>
+      <p>위치, 연락처, 외부 캘린더 쓰기 권한은 사용하지 않습니다.</p>
+
+      <h2>4. 보관과 삭제</h2>
+      <ul>
+        <li>Android 자동 백업과 기기 간 전송은 꺼져 있습니다 (<code>allowBackup=false</code>).</li>
+        <li>선택 로그인 동기화나 <code>.shiftbook</code> 암호화 백업 없이 앱을 삭제하거나 기기를 초기화·분실·교체하면 기기 기록은 복구할 수 없습니다.</li>
+        <li><strong>계정 및 서버 데이터 삭제</strong>: 앱 안 <code>설정 → 계정 · 클라우드 동기화 → 계정 삭제</code>에서 즉시 삭제할 수 있으며, 자세한 안내는 <a href="delete-account.html">계정 삭제 안내 페이지</a>를 확인하세요.</li>
+      </ul>
+
+      <h2>5. 암호화 백업 및 잠금</h2>
+      <ul>
+        <li><code>설정 → 백업·보안 → 백업과 복원</code>에서 10~128자 암호로 <code>.shiftbook</code> 백업을 만들 수 있습니다. 알람 규칙도 포함되며 복원 후 안전을 위해 꺼져 있어 달력 위 안내 또는 <code>설정 → 출근·퇴근 알림</code>에서 다시 켤 수 있습니다.</li>
+        <li>암호는 앱이 저장하지 않으므로 잊으면 복원할 수 없습니다.</li>
+        <li>앱 잠금·급여 화면 보호는 Android 기기 인증을 사용하며, 생체 정보·기기 암호는 앱이 읽거나 저장하지 않습니다.</li>
+      </ul>
+
+      <h2>6. 아동</h2>
+      <p>만 14세 미만 아동을 대상으로 하지 않으며, 아동의 정보를 별도로 수집하지 않습니다.</p>
+
+      <h2>7. 오픈소스</h2>
+      <p>AndroidX(Activity·Lifecycle·Core·Credentials), Jetpack Compose·Material 3·Material Icons, Room, Gson, Kotlin 표준 라이브러리·coroutines, Google Play Services Ads·UMP·Billing·Google ID 및 내장 서체 Shiftbook Sans(Pretendard 기반 수정본, SIL OFL 1.1)를 사용합니다.</p>
+
+      <h2>8. 운영자 및 문의</h2>
+      <ul>
+        <li>운영자(사업자): 매출팩토리 (대표자: 고병수)</li>
+        <li>사업자등록번호: 602-12-73748</li>
+        <li>통신판매업 신고번호: 2026-부산진-0201</li>
+        <li>사업장 주소: 부산광역시 부산진구 범일로 181, 2층 1001호 (범천동, 우편번호 47355)</li>
+        <li>대표 연락처: 010-8477-6339</li>
+        <li>문의 이메일: <a href="mailto:qudtnrh@gmail.com">qudtnrh@gmail.com</a> (영업일 3일 이내 응답 목표)</li>
+      </ul>
+    </article>
+  </main>
+</body>
+</html>
